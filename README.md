@@ -43,12 +43,12 @@ Port ini sudah punya template Django dasar untuk dashboard, booking, revenue, at
 
 <!-- AUTO-UPDATE:START -->
 **⏰ Diperbarui pada:**
-- **WIB:** Senin, 21 Desember 2026 09:42:16 WIB
-- **WITA:** Senin, 21 Desember 2026 10:42:16 WITA
-- **WIT:** Senin, 21 Desember 2026 11:42:16 WIT
+- **WIB:** Senin, 21 Desember 2026 16:44:29 WIB
+- **WITA:** Senin, 21 Desember 2026 17:44:29 WITA
+- **WIT:** Senin, 21 Desember 2026 18:44:29 WIT
 
 **💡 Kutipan Inspiratif:**
-> *"Debugging is twice as hard as writing the code in the first place."* — Brian Kernighan
+> *"Controlling complexity is the essence of computer programming."* — Brian Kernighan
 
 🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
 <!-- AUTO-UPDATE:END -->
